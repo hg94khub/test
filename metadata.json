@@ -1,0 +1,6 @@
+{
+  "name": "AquaSense 3D - ระบบรดน้ำต้นไม้อัตโนมัติอัจฉริยะ",
+  "description": "เว็บแอปพลิเคชันจำลองระบบรดน้ำต้นไม้อัตโนมัติ 3 มิติ พร้อมตรวจวัดความชื้นในดิน ควบคุมปั๊มน้ำ ตั้งเวลา และ Dashboard วิเคราะห์ข้อมูลแบบเรียลไทม์สำหรับสื่อการเรียนรู้ด้าน Smart Farm และ IoT",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
